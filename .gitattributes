@@ -1,0 +1,2 @@
+# LF in the repository and in every working copy, whatever core.autocrlf says (packyard-core#5).
+* text=auto eol=lf
